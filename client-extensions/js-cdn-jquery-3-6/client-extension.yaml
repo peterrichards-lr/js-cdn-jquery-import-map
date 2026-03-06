@@ -1,0 +1,5 @@
+js-cdn-jquery-3-6:
+    name: "CDN - jQuery v3.6.0"
+    type: jsImportMapsEntry
+    bareSpecifier: jquery
+    url: https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js
